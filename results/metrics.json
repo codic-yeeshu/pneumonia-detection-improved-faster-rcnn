@@ -1,0 +1,20 @@
+{
+  "subset_evaluation_notice": "Evaluated on fixed 500-image test subset at 512x512 resolution",
+  "test_metrics": {
+    "AP@0.4": 0.19502340836353022,
+    "AP@0.5": 0.06270416905292625,
+    "AP@0.6": 0.017466344676153635,
+    "AP@0.7": 0.002687762406520396,
+    "mAP": 0.06947042112478263,
+    "total_gt_boxes": 798,
+    "total_predictions": 8410
+  },
+  "paper_baseline": {
+    "AP@0.4": 0.6849,
+    "AP@0.5": 0.494,
+    "AP@0.6": 0.2863,
+    "AP@0.7": 0.104,
+    "mAP": 0.3923
+  },
+  "best_validation_mAP": 0.03079043067112526
+}

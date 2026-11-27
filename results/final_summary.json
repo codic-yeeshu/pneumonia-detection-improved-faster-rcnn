@@ -1,0 +1,29 @@
+{
+  "project": "Pneumonia Detection Using an Improved Algorithm Based on Faster R-CNN",
+  "phase": 3,
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "total_runtime_seconds": 637.1484007835388,
+  "total_runtime_hours": 0.17698566688431633,
+  "completed_epochs": 3,
+  "planned_epochs": 3,
+  "train_subset_size": 2500,
+  "validation_subset_size": 300,
+  "test_subset_size": 500,
+  "best_validation_mAP": 0.03079043067112526,
+  "test_mAP": 0.06947042112478263,
+  "test_metrics": {
+    "AP@0.4": 0.19502340836353022,
+    "AP@0.5": 0.06270416905292625,
+    "AP@0.6": 0.017466344676153635,
+    "AP@0.7": 0.002687762406520396,
+    "mAP": 0.06947042112478263,
+    "total_gt_boxes": 798,
+    "total_predictions": 8410
+  },
+  "improvements_implemented": {
+    "improvement_1_augmentation": "Affine (rotation [-5,5] deg, translation <=2%), brightness & contrast [0.9,1.1], 4-corner box transformation, negative preservation, no vertical flip",
+    "improvement_2_fpn": "Corrected spatial downsampling (C2:128, C3:64, C4:32, C5:16, C6:8), learnable weighted fusion, exact bilinear interpolation, 3x3 smooth convs (P2-P6, 256 ch)",
+    "improvement_3_gradcam": "Dedicated post-training Grad-CAM attribution using real pneumonia detection scores hooked at FPN P4"
+  }
+}
